@@ -1,11 +1,4 @@
-/*
-TODO
-- Have a sheet called debug, all console log info is added to it (each item on a new row)
-*/
-
 function importTrelloDataFromDrive() {
-  // Replace with your JSON file ID
-  // const fileId = '1eXib18ylV7u-dp_TFVdirgDUd48RPLFM';
   const fileId = Browser.inputBox(
     "Enter the Google Drive file ID of the JSON file:"
   );
